@@ -82,13 +82,6 @@ A machine learning project that predicts international football match outcomes u
 - **Agentic AI Bootcamp** – Salesforce
 - **DevSecOps Certification** – GIR Technologies
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Krishna-Dikshit&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krishna-Dikshit&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
